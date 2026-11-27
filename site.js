@@ -111,3 +111,19 @@
     else if (e.key === 'ArrowLeft') show(idx - 1);
   });
 })();
+
+
+/* Limpieza del menú: elimina entradas duplicadas (p. ej. "Desarrollos" repetido) y anida bien los links */
+(function(){
+  var ul=document.querySelector('.nav-links'); if(!ul) return;
+  var seen={};
+  Array.prototype.slice.call(ul.querySelectorAll('a')).forEach(function(a){
+    if(a.classList.contains('btn')) return;
+    var k=a.getAttribute('href');
+    if(seen[k]){ var li=a.parentNode; if(li.children.length===1){li.remove();} else {a.remove();} } else { seen[k]=1; }
+  });
+  Array.prototype.slice.call(ul.querySelectorAll('li')).forEach(function(li){
+    var links=li.querySelectorAll(':scope > a:not(.btn)');
+    if(links.length>1){ for(var i=1;i<links.length;i++){ var n=document.createElement('li'); n.appendChild(links[i]); li.parentNode.insertBefore(n,li.nextSibling); } }
+  });
+})();

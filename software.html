@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Michroma&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="img/logo-dga.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="dga-2.css">
 </head>
 <body>
 
@@ -28,8 +29,7 @@
       <li><a href="software.html" aria-current="page">Software</a></li>
       <li><a href="obras.html">Obras</a></li>
       <li><a href="desarrollos.html">Desarrollos</a></li>
-      <li><a href="desarrollos.html">Desarrollos</a>
-        <a href="nosotros.html">Nosotros</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
       <li><a href="contacto.html">Contacto</a></li>
       <li class="nav-cta"><a class="btn btn--solid" href="contacto.html">Hablemos</a></li>
     </ul>
@@ -40,127 +40,85 @@
 <section class="page-hero">
   <div class="wrap reveal">
     <p class="eyebrow">Software</p>
-    <h1>Herramientas que podés usar hoy.</h1>
-    <p class="lead">Productos digitales para construir e invertir con números a la vista. Cada uno viene en una versión <strong>Free</strong> para empezar y una <strong>Pro</strong> con todo. Y si tu caso es distinto, los adaptamos a tu medida.</p>
+    <h1>Cuatro herramientas. Un método.</h1>
+    <p class="lead">Lo que hacemos en obra, convertido en software: para evaluar una compra, calcular una inversión, presupuestar y controlar una obra. Cada una tiene versión gratuita para empezar y Pro para ir a fondo.</p>
+    <p class="sw-hero-note">Pago con Mercado Pago · Acceso Pro por código · Sin suscripción</p>
   </div>
 </section>
 
-<!-- PRODUCTOS -->
+<section class="section section--tight">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Para comprar e invertir</p><h2>Decidí con números, no con intuición.</h2></div>
+    <div class="sw-grid reveal">
+      <div class="sw-card">
+        <span class="idx">01 · Compradores</span><h3>HomeScore Precompra</h3>
+        <div class="for">Vivienda u oficina · antes de comprar</div>
+        <p>Una inspección guiada por rubro que ordena lo que ves en la visita y lo convierte en un diagnóstico priorizado.</p>
+        <ul><li><b>Free:</b> 4 preguntas por rubro y panorama general</li><li><b>Pro:</b> 7 preguntas por rubro, alternativas más técnicas y diagnóstico para decidir</li></ul>
+        <div class="sw-price">$15.000 <small>Pro · pago único</small></div>
+        <div class="sw-actions"><a class="btn btn--solid" href="precompra/index.html">Probar gratis</a><a class="btn btn--ghost" href="precompra/pro/index.html">Ver Pro</a></div>
+      </div>
+      <div class="sw-card">
+        <span class="idx">02 · Inversores</span><h3>Flipping</h3>
+        <div class="for">Compra · reforma · venta</div>
+        <p>Chequeo de riesgos por categoría y calculadora de margen con los números que cargás vos, más registro antes/después.</p>
+        <ul><li><b>Free:</b> checklist de riesgos y calculadora de margen</li><li><b>Pro:</b> memo de inversión en PDF y evaluaciones ilimitadas por 30 días</li></ul>
+        <div class="sw-price">$15.000 <small>Pro · 30 días de acceso</small></div>
+        <div class="sw-actions"><a class="btn btn--solid" href="precompra/flipping/index.html">Probar gratis</a><a class="btn btn--ghost" href="precompra/flipping/pro/index.html">Ver Pro</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Para profesionales de obra</p><h2>Presupuestá y controlá en el mismo flujo.</h2></div>
+    <div class="sw-grid reveal">
+      <div class="sw-card">
+        <span class="idx">03 · Presupuesto</span><h3>DGA Ledger</h3>
+        <div class="for">Arquitectos, constructores, gestores</div>
+        <p>Presupuesto por rubros e ítems con totales automáticos. Los precios los cargás y actualizás vos: la herramienta ordena, no inventa.</p>
+        <ul><li><b>Free:</b> estructura, cómputo y totales</li><li><b>Pro:</b> precios editables, presupuesto en PDF y certificación mensual</li></ul>
+        <div class="sw-price">$15.000 <small>Pro · pago único</small></div>
+        <div class="sw-actions"><a class="btn btn--solid" href="ledger/index.html">Probar gratis</a><a class="btn btn--ghost" href="ledger/pro/index.html">Ver Pro</a></div>
+      </div>
+      <div class="sw-card">
+        <span class="idx">04 · Control de obra</span><h3>DGA Control</h3>
+        <div class="for">Se alimenta del presupuesto de Ledger</div>
+        <p>Tablero con avance, desvíos, historial de certificaciones y tareas, sin cargar nada dos veces.</p>
+        <ul><li>Indicadores de avance por rubro</li><li>Historial de certificaciones</li><li>Tareas de obra</li></ul>
+        <div class="sw-price">$25.000 <small>pago único</small></div>
+        <div class="sw-actions"><a class="btn btn--solid" href="control/pro/index.html">Obtener Control</a><a class="btn btn--ghost" href="control/index.html">Ver demo</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">Cómo se conectan</p><h2>De la compra a la obra terminada.</h2></div>
+    <div class="sw-flow reveal"><b>HomeScore</b><i>→</i><b>Flipping</b><i>·</i><b>Ledger</b><i>→</i><b>Control</b></div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Productos</p>
-      <h2>Elegí la herramienta, elegí el plan.</h2>
+    <div class="sec-head reveal"><p class="eyebrow">Preguntas frecuentes</p><h2>Lo que suelen preguntar.</h2></div>
+    <div class="sw-faq reveal">
+      <details><summary>¿Cómo recibo el acceso Pro?</summary><p>Pagás con Mercado Pago y te enviamos un código personal por WhatsApp o mail. Lo ingresás en la herramienta y queda desbloqueada.</p></details>
+      <details><summary>¿La herramienta trae precios de materiales y mano de obra?</summary><p>No. Los precios los cargás vos, porque varían por zona, proveedor y fecha. La herramienta organiza y calcula con tus valores.</p></details>
+      <details><summary>¿Mis datos quedan guardados en la web?</summary><p>Los datos de tus obras se guardan en tu propio navegador. Para pasar de un dispositivo a otro, exportá a PDF.</p></details>
+      <details><summary>¿Puedo usar un solo código en varios equipos?</summary><p>El código admite un número limitado de activaciones, pensado para uso personal o de un estudio chico. Para equipos más grandes, escribinos.</p></details>
+      <details><summary>¿Necesito una versión a medida para mi estudio?</summary><p>Podemos adaptar cualquiera de las herramientas a tu forma de trabajo. Contanos qué necesitás.</p></details>
     </div>
-
-    <!-- Producto 1 -->
-    <div class="product reveal">
-      <div class="prod-head">
-        <span class="idx">01 / Cómputo y presupuesto</span>
-        <h3>Planilla de presupuesto de obra</h3>
-        <p>Cargá rubros, ítems y cantidades, y obtené el presupuesto ordenado, con análisis de precios y curva de inversión.</p>
-      </div>
-      <div class="tiers">
-        <div class="tier">
-          <span class="tier-name">Free</span>
-          <div class="price">Gratis</div>
-          <ul>
-            <li>Estructura por rubros e ítems</li>
-            <li>Cómputo y totales automáticos</li>
-            <li>Exportación a PDF</li>
-          </ul>
-          <a class="btn btn--ghost" href="ledger/index.html">Descargar</a>
-        </div>
-        <div class="tier tier--pro">
-          <span class="tier-name">Pro</span>
-          <div class="price">$ —<small> / a definir</small></div>
-          <ul>
-            <li>Todo lo del plan Free</li>
-            <li>Análisis de precio unitario</li>
-            <li>Curva de inversión y cronograma</li>
-            <li>Actualización por índices</li>
-          </ul>
-          <a class="btn btn--solid" href="ledger/index.html">Obtener Pro</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Producto 2 -->
-    <div class="product reveal">
-      <div class="prod-head">
-        <span class="idx">02 / Control de costos</span>
-        <h3>DGA Control</h3>
-        <p>Certificación mensual de avance, tablero de control con desvíos y tareas de obra — sobre el presupuesto que armaste en DGA Ledger, sin cargar nada de nuevo.</p>
-      </div>
-      <div class="tiers">
-        <div class="tier">
-          <span class="tier-name">Requiere</span>
-          <div class="price">Ledger</div>
-          <ul>
-            <li>Una obra guardada en DGA Ledger</li>
-            <li>Vista previa bloqueada de todo el tablero</li>
-          </ul>
-          <a class="btn btn--ghost" href="ledger/index.html">Ir a DGA Ledger</a>
-        </div>
-        <div class="tier tier--pro">
-          <span class="tier-name">Acceso</span>
-          <div class="price">$ —<small> / a definir</small></div>
-          <ul>
-            <li>Certificación mensual de avance</li>
-            <li>Tablero de control con semáforo y desvíos</li>
-            <li>Tracker de tareas de obra</li>
-            <li>Evolución de certificados en el tiempo</li>
-          </ul>
-          <a class="btn btn--solid" href="control/index.html">Ir a DGA Control</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Producto 3 -->
-    <div class="product reveal">
-      <div class="prod-head">
-        <span class="idx">03 / Inversión inmobiliaria</span>
-        <h3>Evaluación de precompra de inmuebles</h3>
-        <p>Antes de comprar, sabé en qué te metés: estado, costos de refacción y si el número cierra. Pensada para inversores y compradores.</p>
-      </div>
-      <div class="tiers">
-        <div class="tier">
-          <span class="tier-name">Free</span>
-          <div class="price">Gratis</div>
-          <ul>
-            <li>Checklist de relevamiento</li>
-            <li>Estimación rápida de refacción</li>
-            <li>Semáforo de decisión</li>
-          </ul>
-          <a class="btn btn--ghost" href="precompra/index.html">Probar gratis</a>
-          <a class="btn btn--ghost" href="precompra/flipping/index.html" style="margin-left:10px">Modo Flipping</a>
-        </div>
-        <div class="tier tier--pro">
-          <span class="tier-name">Pro</span>
-          <div class="price">$ —<small> / a definir</small></div>
-          <ul>
-            <li>Informe completo de precompra</li>
-            <li>Costos de refacción detallados</li>
-            <li>Viabilidad y retorno estimado</li>
-            <li>Comparación entre inmuebles</li>
-          </ul>
-          <a class="btn btn--solid" href="contacto.html">Obtener Pro</a>
-        </div>
-      </div>
-    </div>
-
   </div>
 </section>
 
-<!-- A MEDIDA -->
-<section class="section dark cta-band" style="background:var(--ink)">
+<section class="section dark cta-band">
   <div class="wrap reveal">
-    <p class="eyebrow" style="justify-content:center">A medida</p>
-    <h2>¿Tu caso no entra en una plantilla?</h2>
-    <p>Reacomodamos cualquiera de estas herramientas a tus rubros, tu empresa y tu forma de trabajar. Vos contás el problema, nosotros armamos la versión que te sirve.</p>
-    <div class="cta-actions">
-      <a class="btn btn--light" href="contacto.html">Pedir versión a medida <span class="arrow">→</span></a>
-    </div>
+    <h2>¿Tu caso es distinto?</h2>
+    <p>Adaptamos las herramientas a tu estudio o a tu obra.</p>
+    <div class="cta-actions"><a class="btn btn--light" href="contacto.html">Pedir versión a medida <span class="arrow">→</span></a></div>
   </div>
 </section>
 
