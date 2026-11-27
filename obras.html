@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Michroma&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="img/logo-dga.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="dga-2.css">
 </head>
 <body>
 
@@ -28,73 +29,43 @@
       <li><a href="software.html">Software</a></li>
       <li><a href="obras.html" aria-current="page">Obras</a></li>
       <li><a href="desarrollos.html">Desarrollos</a></li>
-      <li><a href="desarrollos.html">Desarrollos</a>
-        <a href="nosotros.html">Nosotros</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
       <li><a href="contacto.html">Contacto</a></li>
       <li class="nav-cta"><a class="btn btn--solid" href="contacto.html">Hablemos</a></li>
     </ul>
   </div>
 </header>
 
-<section class="page-hero">
+<section class="p2-hero" style="--bg:url(fotos/casino-obra.jpg)">
   <div class="wrap reveal">
     <p class="eyebrow">Obras</p>
-    <h1>Gerenciamiento de obra a escala.</h1>
-    <p class="lead">Gerenciamos programas de obra completos: redes nacionales, cadenas comerciales y obra naval. Cada proyecto, dirigido, gestionado y administrado de principio a fin.</p>
+    <h1>Obra real, a escala real.</h1>
+    <p class="lead">Redes nacionales, cadenas comerciales, edificios públicos, patrimonio, obra naval y stands. Cada proyecto, dirigido, gestionado y administrado de principio a fin.</p>
   </div>
 </section>
-
 <section class="section">
   <div class="wrap">
-    <div class="works reveal">
-      <a class="work work--gallery" href="#" data-imgs="fotos/ypf-estacion.jpg,fotos/ypf-tanques-aerea.jpg,fotos/ypf-tanque.jpg,fotos/ypf-tanques-montana.jpg,fotos/ypf-obra.jpg">
-        <span class="gal-hint">Galería · 5</span>
-        <img class="ph" src="fotos/ypf-estacion.jpg" alt="Estación de servicio YPF terminada">
-        <div class="work-body">
-          <div class="work-meta"><span>+500 estaciones</span><span>YPF</span><span>1994–1998</span></div>
-          <h3>Red de estaciones de servicio</h3>
-        </div>
-      </a>
-
-      <a class="work work--gallery" href="#" data-imgs="fotos/salinas-frente.jpg,fotos/salinas-interior.jpg,fotos/salinas-banco.jpg,fotos/salinas-caja.jpg,fotos/salinas-obra.jpg,fotos/salinas-marcas.jpg">
-        <span class="gal-hint">Galería · 6</span>
-        <img class="ph" src="fotos/salinas-frente.jpg" alt="Local Elektra y Punto Azteca — Grupo Salinas">
-        <div class="work-body">
-          <div class="work-meta"><span>Grupo Salinas</span><span>Elektra · Punto Azteca</span><span>2005–2007</span></div>
-          <h3>Cadena de locales comerciales</h3>
-        </div>
-      </a>
-
-      <a class="work work--gallery" href="#" data-imgs="fotos/casino-obra.jpg,fotos/casino-buque.jpg,fotos/casino-proa.jpg,fotos/casino-muelle.jpg,fotos/casino-detalle.jpg,fotos/casino-rio.jpg">
-        <span class="gal-hint">Galería · 6</span>
-        <img class="ph" src="fotos/casino-obra.jpg" alt="Montaje del Buque Casino Princess en el astillero">
-        <div class="work-body">
-          <div class="work-meta"><span>CIRSA</span><span>Obra naval y civil</span><span>Muelles de amarre</span></div>
-          <h3>Buque Casino Princess</h3>
-        </div>
-      </a>
-
-      <a class="work work--gallery" href="#" data-imgs="fotos/sadaic-salon.jpg,fotos/sadaic-biblioteca-1.jpg,fotos/sadaic-biblioteca-2.jpg,fotos/sadaic-restauracion.jpg,fotos/sadaic-salon-2.jpg">
-        <span class="gal-hint">Galería · 5</span>
-        <img class="ph" src="fotos/sadaic-salon.jpg" alt="Salón Noble de SADAIC restaurado: parquet y boiserie de madera">
-        <div class="work-body">
-          <div class="work-meta"><span>Restauración</span><span>Patrimonial</span><span>SADAIC · CABA</span></div>
-          <h3>Salón Noble — SADAIC</h3>
-        </div>
-      </a>
-
-      <a class="work" href="contacto.html">
-        <img class="ph" src="fotos/edificio-comercial.jpg" alt="Edificio comercial en ejecución: estructura con encofrado y puntales de losa">
-        <div class="work-body">
-          <div class="work-meta"><span>Comercial</span><span>620 m²</span><span>En ejecución</span></div>
-          <h3>Edificio comercial</h3>
-        </div>
-      </a>
+    <div class="ob-filters reveal"><button data-f="todas" class=on>Todas</button><button data-f="estaciones">Estaciones de servicio</button><button data-f="naval">Obra naval y civil</button><button data-f="institucional">Institucional y patrimonio</button><button data-f="comercial">Comercial</button><button data-f="stands">Stands y eventos</button></div>
+    <div class="ob-grid">
+<a class="ob-card wide work--gallery" data-cat="naval" href="#" data-imgs="fotos/casino-obra.jpg,fotos/casino-buque.jpg,fotos/casino-proa.jpg,fotos/casino-muelle.jpg,fotos/casino-detalle.jpg,fotos/casino-rio.jpg"><img src="fotos/casino-obra.jpg" alt="Buque Casino Princess"><span class="n">6 fotos</span><div class="cap"><small>Obra civil y naval · CIRSA · Muelles de amarre</small><h3>Buque Casino Princess</h3><p>Construcción civil combinada con obra naval.</p></div></a>
+<a class="ob-card work--gallery" data-cat="estaciones" href="#" data-imgs="fotos/ypf-estacion.jpg,fotos/ypf-tanques-aerea.jpg,fotos/ypf-tanque.jpg,fotos/ypf-tanques-montana.jpg,fotos/ypf-obra.jpg"><img src="fotos/ypf-estacion.jpg" alt="Red de estaciones YPF"><span class="n">5 fotos</span><div class="cap"><small>Estaciones de servicio · Red nacional · 1994–1998</small><h3>Red de estaciones YPF</h3><p>+500 estaciones: recambio de tanques, SASH y remodelación integral.</p></div></a>
+<a class="ob-card wide work--gallery" data-cat="institucional" href="#" data-imgs="fotos/unlp-informatica-3.jpg,fotos/unlp-informatica-1.jpg,fotos/unlp-informatica-2.jpg,fotos/unlp-informatica-4.jpg"><img src="fotos/unlp-informatica-3.jpg" alt="UNLP · Informática"><span class="n">4 fotos</span><div class="cap"><small>Edificios públicos e institucionales · UNLP</small><h3>UNLP · Informática</h3><p>Obra de edificio universitario, de la estructura al edificio terminado.</p></div></a>
+<a class="ob-card work--gallery" data-cat="estaciones" href="#" data-imgs="fotos/rhasa-1.jpg,fotos/rhasa-2.jpg"><img src="fotos/rhasa-1.jpg" alt="Estaciones RHASA"><span class="n">2 fotos</span><div class="cap"><small>Estaciones de servicio · RHASA</small><h3>Estaciones RHASA</h3><p>Obra de estación de servicio de la red RHASA.</p></div></a>
+<a class="ob-card wide work--gallery" data-cat="stands" href="#" data-imgs="fotos/stand-pulsazione-1.jpg,fotos/stand-pulsazione-2.jpg,fotos/stand-pulsazione-render.jpg"><img src="fotos/stand-pulsazione-1.jpg" alt="Pulsazione"><span class="n">3 fotos</span><div class="cap"><small>Stands y eventos · Stand</small><h3>Pulsazione</h3><p>Diseño y montaje de stand, del render a la obra.</p></div></a>
+<a class="ob-card work--gallery" data-cat="institucional" href="#" data-imgs="fotos/municipal-berazategui-2.jpg,fotos/municipal-berazategui-1.jpg,fotos/municipal-berazategui-fachadas.jpg,fotos/municipal-berazategui-planta.jpg"><img src="fotos/municipal-berazategui-2.jpg" alt="Nuevo edificio municipal"><span class="n">4 fotos</span><div class="cap"><small>Edificios públicos e institucionales · Municipalidad de Berazategui</small><h3>Nuevo edificio municipal</h3><p>Proyecto: plantas, fachadas y cortes.</p></div></a>
+<a class="ob-card wide work--gallery" data-cat="comercial" href="#" data-imgs="fotos/salinas-frente.jpg,fotos/salinas-interior.jpg,fotos/salinas-banco.jpg,fotos/salinas-caja.jpg,fotos/salinas-obra.jpg,fotos/salinas-marcas.jpg"><img src="fotos/salinas-frente.jpg" alt="Cadena de locales comerciales"><span class="n">6 fotos</span><div class="cap"><small>Comercial · Grupo Salinas · 2005–2007</small><h3>Cadena de locales comerciales</h3><p>Elektra y Punto Azteca: despliegue multi-marca con estándar repetible.</p></div></a>
+<a class="ob-card work--gallery" data-cat="stands" href="#" data-imgs="fotos/stand-cheddys-1.jpg,fotos/stand-cheddys-2.jpg,fotos/stand-cheddys-4.jpg"><img src="fotos/stand-cheddys-1.jpg" alt="Cheddy's Hot Food & Good Dogs"><span class="n">3 fotos</span><div class="cap"><small>Stands y eventos · Stand · 2012</small><h3>Cheddy's Hot Food & Good Dogs</h3><p>Proyecto de stand: vistas, planta y croquis.</p></div></a>
+<a class="ob-card wide work--gallery" data-cat="institucional" href="#" data-imgs="fotos/sadaic-salon.jpg,fotos/sadaic-biblioteca-1.jpg,fotos/sadaic-biblioteca-2.jpg,fotos/sadaic-restauracion.jpg,fotos/sadaic-salon-2.jpg"><img src="fotos/sadaic-salon.jpg" alt="Salón Noble — SADAIC"><span class="n">5 fotos</span><div class="cap"><small>Restauración patrimonial · SADAIC · CABA</small><h3>Salón Noble — SADAIC</h3><p>Restauración de parquet, boiserie y biblioteca.</p></div></a>
+<a class="ob-card work--gallery" data-cat="stands" href="#" data-imgs="fotos/stand-dow-quimica-1.jpg"><img src="fotos/stand-dow-quimica-1.jpg" alt="Dow Química"><span class="n">1 foto</span><div class="cap"><small>Stands y eventos · Stand</small><h3>Dow Química</h3><p>Estructura liviana de sombra para evento.</p></div></a>
+<a class="ob-card work--gallery" data-cat="comercial" href="#" data-imgs="fotos/edificio-comercial.jpg"><img src="fotos/edificio-comercial.jpg" alt="Edificio comercial"><span class="n">1 foto</span><div class="cap"><small>Comercial · 620 m² · En ejecución</small><h3>Edificio comercial</h3><p>Estructura con encofrado y puntales de losa.</p></div></a>
+<a class="ob-card work--gallery" data-cat="stands" href="#" data-imgs="fotos/dique2-2.jpg,fotos/dique2-1.jpg"><img src="fotos/dique2-2.jpg" alt="Salón de eventos — Dique 2"><span class="n">2 fotos</span><div class="cap"><small>Stands y eventos · Puerto Madero · Mayo 2008</small><h3>Salón de eventos — Dique 2</h3><p>Proyecto para Gotan Trading SA.</p></div></a>
     </div>
   </div>
-
 </section>
-
+<script>
+(function(){var b=document.querySelectorAll('.ob-filters button'),c=document.querySelectorAll('.ob-card');
+b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.classList.remove('on')});x.classList.add('on');var f=x.dataset.f;c.forEach(function(k){k.classList.toggle('hide',f!=='todas'&&k.dataset.cat!==f)})})})})();
+</script>
 <section class="section dark cta-band" style="background:var(--ink)">
   <div class="wrap reveal">
     <p class="eyebrow" style="justify-content:center">El próximo puede ser el tuyo</p>
